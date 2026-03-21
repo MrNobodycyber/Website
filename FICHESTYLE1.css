@@ -1,0 +1,91 @@
+.fond {
+ background-image:url("image_noire.png"); /* download img*/
+ background-size: cover; /* redimensionner l'image automatiquement. */
+}
+
+a {
+text-decoration: none;	
+color : white;	
+}
+
+a:hover{
+	color:red;
+	
+	
+}
+
+
+h1 {
+	text-align: center;
+	font-family: OCR A Std, cursive;
+	color:green;
+	text-shadow:0 0 20px green	; /* applique de l'ombre verte sur le texte de h1*/ 
+	
+}
+
+.text_g{ /* création de class*/ 
+	
+ font-family: OCR A Std, cursive;
+ text-align : left;
+ color: green; 
+ text-shadow: 0 0 20px green;
+	
+}
+
+.text_center{ /* création de class*/ 
+	
+ font-family: OCR A Std, cursive;
+ text-align : center;
+ color: green;
+ text-shadow: 0 0 20px green;
+	
+}
+
+.text_d{ /* création de class*/ 
+	
+ font-family: OCR A Std, cursive;
+ text-align : right;
+ color: green; /* 75B5E0*/ 
+ text-shadow: 0 0 20px green;
+	
+}
+
+
+
+
+
+.center_image {
+
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+  position: absolute;
+  top: 80px;
+  left: 5px;;
+}
+
+
+	
+.button { /*active = faire bouger le bouton*/ 	
+	color:white;
+	border-radius: 20px;
+	background-color : black;
+	padding :8px 40px; /*hauteur largeur du button en px*/
+	border-bottom: 5px solid #57599f ; /*permet de jouer avec le bas du boutton*/
+	font-family:  OCR A Std, cursive;
+	cursor: pointer;
+	line-height:3em; /* espace entre les boutons*/
+	
+	
+	
+}   
+
+.button:hover {  /*hover = survoler le bouton + action du bouton*/ 	
+	color: red;
+	border-bottom : 3px solid red;
+	
+	
+
+
+

@@ -1,0 +1,85 @@
+h1 {
+text-align : center;
+color : white;
+font-style: oblique 10deg;	
+
+}
+
+
+.fond {
+ background-image:url("back_fan.png"); /* download img*/
+ background-size: cover; /* redimensionner l'image automatiquement. */
+ opacity:0,33;
+}
+
+.center_image {
+
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+  position: absolute;
+  top: 	220px;
+  left: 5px;
+  z-index : -1;
+}
+
+.left_image {
+
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+  position: absolute;
+  top: 	80px;
+  right: 5px;
+  z-index : 1;
+}
+.button {
+	color : white;
+	border-radius: 20px;
+	background-color: black;
+	padding: 8px 40px;
+	border-bottom: 5px solid red ; /*permet de jouer avec le bas du boutton*/
+	font-family: oblique;
+	cursor: pointer;
+	line-height:3em; /* espace entre les boutons*/
+	
+}
+.button:hover {
+color : red;	
+	
+}
+
+
+
+
+
+
+a {
+	text-decoration: none;
+	color : white;
+	
+}
+
+.tabl_class_g {
+
+color: white;	
+border : 5px solid white;	
+}
+
+.tabl_class_d {
+color : white;	
+border : 5px solid white;	
+position: absolute;
+top: 400px;
+right: 60px;
+
+}
+
+
+nav {
+	
+background-color : grey;	
+	
+}

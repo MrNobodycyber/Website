@@ -1,0 +1,84 @@
+.button {
+	color : white;
+	border-radius: 20px;
+	background-color: black;
+	padding: 8px 40px;
+	border-bottom: 5px solid red ; /*permet de jouer avec le bas du boutton*/
+	font-family: oblique;
+	cursor: pointer;
+	line-height:3em; /* espace entre les boutons*/
+	
+}
+.button:hover {
+color : red;	
+	
+}
+.fond {
+ background-image:url("drapeau_anglais.jpg"); /* download img*/
+ background-size: cover; /* redimensionner l'image automatiquement. */
+ background-color : transparent; /*mettre de la trnasparence sur le fond avec Alpha*/
+}
+
+#titre {
+	text-align: center;
+	font-family: OCR A Std, cursive;
+	color:#0AEAFA;
+	text-decoration : underline;
+}
+
+
+a {
+text-decoration: none;	
+color : white;	
+}
+
+#center_video {
+	
+text-align : center;
+	
+}
+
+.center_page3{
+text-align: center;
+color : white;
+background-color: black;
+border-radius: 30px;
+font-style:oblique;
+font-size: 20px;
+}
+
+.center_image {
+	
+display: block;
+margin-left: auto;
+margin-right: auto;
+width: 50%;
+position: absolute;
+top: 80px;
+right: 5px;	
+	
+}
+
+.bordur_photo {
+	
+border-radius: 10px;	
+}
+
+.text_g {
+	
+text-align:left;
+color : white;
+font-size: 30px;
+background-color:black;
+border-radius : 5px;
+	
+	
+}
+
+#aa {
+	
+color : white;
+font-style: oblique;
+font-size: 20px;
+	
+}

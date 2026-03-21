@@ -1,0 +1,29 @@
+.button {
+	color : white;
+	border-radius: 20px;
+	background-color: black;
+	padding: 8px 40px;
+	border-bottom: 5px solid red ; /*permet de jouer avec le bas du boutton*/
+	font-family: oblique;
+	cursor: pointer;
+	line-height:3em; /* espace entre les boutons*/
+	text-decoration:none;
+	
+}
+.button:hover {
+color : red;	
+	
+}
+.fond {
+ background-image:url("fond_gris.png"); /* download img*/
+ background-size: cover; /* redimensionner l'image automatiquement. */
+ background-color : transparent; /*mettre de la trnasparence sur le fond avec Alpha*/
+color : white;
+}
+
+#titl {
+
+color:white;
+text-align: center;	
+	
+}
